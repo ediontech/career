@@ -1,0 +1,27 @@
+import { useEffect } from 'react';
+import { PageTransition } from '@/components/layout/PageTransition';
+import { Faq as FaqSection } from '@/components/sections/Faq';
+import { Newsletter } from '@/components/sections/Newsletter';
+
+export default function FaqPage() {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
+  return (
+    <PageTransition>
+      <div className="pt-32 pb-12 bg-white">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-4xl">
+          <h1 className="text-5xl sm:text-6xl font-display font-bold text-foreground mb-6">
+            Frequently Asked <span className="text-gradient">Questions</span>
+          </h1>
+          <p className="text-xl text-muted-foreground leading-relaxed">
+            Everything you need to know about our platform, mentoring process, and placement guarantees.
+          </p>
+        </div>
+      </div>
+      <FaqSection />
+      <Newsletter />
+    </PageTransition>
+  );
+}

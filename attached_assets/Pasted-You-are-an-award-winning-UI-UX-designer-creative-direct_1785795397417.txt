@@ -1,0 +1,618 @@
+You are an award-winning UI/UX designer, creative director, and senior frontend engineer.
+
+Design and develop a unique, premium, light-themed website for a Career Consulting and Placement Assistance company. The website should feel like a blend of Notion, Framer, Arc Browser, Airbnb, Stripe, Dropbox, Linear, and Awwwards-winning websites.
+
+Avoid generic corporate layouts, Bootstrap-like components, and traditional agency designs. The experience should be elegant, futuristic, highly interactive, and focused on storytelling.
+
+==================================================
+TECH STACK
+==================================================
+
+- HTML5
+- CSS3
+- Vanilla JavaScript (ES6)
+
+Libraries:
+
+- GSAP
+- ScrollTrigger
+- Lenis
+- Three.js
+- Swiper.js
+- Lottie
+- AOS
+- Font Awesome
+
+Requirements:
+
+- CSS variables
+- CSS Grid and Flexbox
+- Modular architecture
+- Reusable components
+- Fully responsive
+- SEO-friendly
+- Fast loading
+
+==================================================
+DESIGN STYLE
+==================================================
+
+Theme: Premium Light Mode
+
+Design language:
+
+- Soft glassmorphism
+- Floating cards
+- Neumorphism accents
+- Bento-grid layouts
+- Editorial typography
+- Smooth gradients
+- Spacious layouts
+- Minimal yet luxurious aesthetics
+
+Inspiration:
+
+- Framer
+- Arc Browser
+- Stripe Atlas
+- Notion
+- Dropbox
+- Linear
+- Apple
+- Awwwards
+
+==================================================
+COLOR PALETTE
+==================================================
+
+Background: #F7F9FC
+
+Surface: #FFFFFF
+
+Primary: #5B67F1
+
+Secondary: #4EC5F1
+
+Accent: #A855F7
+
+Text: #0F172A
+
+Subtext: #64748B
+
+Border: rgba(15,23,42,0.08)
+
+Gradient:
+
+#5B67F1
+↓
+
+#4EC5F1
+↓
+
+#A855F7
+
+==================================================
+TYPOGRAPHY
+==================================================
+
+Primary Font:
+
+- Space Grotesk
+
+Secondary Font:
+
+- Plus Jakarta Sans
+
+Use:
+
+- Bold hero typography
+- Editorial spacing
+- Large headings
+- Elegant hierarchy
+
+==================================================
+FOLDER STRUCTURE
+==================================================
+
+career-consultancy/
+
+index.html
+
+about.html
+
+services.html
+
+pricing.html
+
+faq.html
+
+blog.html
+
+contact.html
+
+blog-details.html
+
+css/
+
+style.css
+
+responsive.css
+
+animations.css
+
+js/
+
+main.js
+
+animations.js
+
+three-scene.js
+
+assets/
+
+images/
+
+icons/
+
+videos/
+
+lottie/
+
+==================================================
+NAVIGATION
+==================================================
+
+Create a floating glass navbar.
+
+Include:
+
+- Logo
+- Home
+- About
+- Programs
+- Services
+- Pricing
+- FAQ
+- Blog
+- Contact
+
+CTA Button:
+
+"Start Your Journey"
+
+Features:
+
+- Sticky navbar
+- Blur on scroll
+- Shrink animation
+- Magnetic button
+- Animated underline
+- Smooth transitions
+
+==================================================
+LOADER
+==================================================
+
+Create a premium animated loader.
+
+Include:
+
+- Morphing logo
+- Circular orbit animation
+- Gradient progress bar
+- Percentage counter
+- Smooth fade-out transition
+
+==================================================
+CUSTOM CURSOR
+==================================================
+
+Features:
+
+- Glowing cursor
+- Magnetic hover
+- Expansion effect
+- Smooth trailing animation
+
+==================================================
+HERO SECTION
+==================================================
+
+Height: 100vh
+
+Instead of a traditional hero section, create a futuristic Career Dashboard.
+
+Left side:
+
+Badge:
+
+"Trusted by 2500+ learners"
+
+Heading:
+
+"Build Your Dream Career With Confidence"
+
+Subheading:
+
+Career mentoring, industry training, resume optimization, interview preparation, and placement support.
+
+Buttons:
+
+- Explore Programs
+- Book Free Session
+
+Right side:
+
+Interactive floating widgets:
+
+- Resume score
+- ATS score
+- Interview rating
+- Salary insights
+- Placement tracker
+- Profile strength
+- Career roadmap
+
+Effects:
+
+- Mouse parallax
+- Floating animation
+- Glassmorphism
+- GSAP text reveal
+- Animated gradients
+
+Statistics:
+
+2500+ Students Trained
+
+700+ Placements
+
+120+ Hiring Partners
+
+96% Success Rate
+
+Animate all counters.
+
+==================================================
+TRUST SECTION
+==================================================
+
+Create an infinite marquee.
+
+Companies:
+
+- Infosys
+- TCS
+- Wipro
+- IBM
+- HCL
+- Deloitte
+- Capgemini
+- Cognizant
+- Tech Mahindra
+- Accenture
+
+Effects:
+
+- Grayscale to color hover
+- Smooth looping animation
+
+==================================================
+ABOUT SECTION
+==================================================
+
+Create an animated curved timeline.
+
+Journey:
+
+Career Discovery
+
+↓
+
+Skill Assessment
+
+↓
+
+Training
+
+↓
+
+Resume Building
+
+↓
+
+Mock Interviews
+
+↓
+
+Placement Assistance
+
+Include:
+
+- SVG path animation
+- Interactive checkpoints
+- Scroll-triggered effects
+
+==================================================
+WHY CHOOSE US
+==================================================
+
+Create a premium Bento-grid layout.
+
+Features:
+
+- Industry Experts
+- Corporate Trainers
+- Live Projects
+- ATS Optimization
+- Resume Building
+- LinkedIn Branding
+- Mock Interviews
+- Placement Support
+- Lifetime Career Guidance
+
+Effects:
+
+- Spotlight hover
+- Floating glow
+- Glass cards
+- Subtle 3D tilt
+
+==================================================
+SERVICES
+==================================================
+
+Create a masonry-style layout.
+
+Services:
+
+- Career Counseling
+- Resume Writing
+- ATS Resume
+- LinkedIn Optimization
+- Interview Preparation
+- Soft Skills
+- Technical Training
+- Corporate Training
+- Placement Assistance
+- Internship Program
+- Career Roadmap
+- Career Switch Guidance
+
+Effects:
+
+- Hover morph
+- Floating icons
+- Glow borders
+- Stagger reveal animation
+
+==================================================
+COURSES
+==================================================
+
+Create circular interactive cards.
+
+Programs:
+
+- Software Development
+- Digital Marketing
+- SEO
+- Data Analytics
+- UI/UX
+- Cyber Security
+- Cloud Computing
+- AI
+- Business Development
+- HR
+
+Effects:
+
+- Rotate on hover
+- Ripple effect
+- Gradient border
+
+==================================================
+PROCESS
+==================================================
+
+Create a horizontal animated timeline.
+
+Steps:
+
+1. Register
+
+2. Career Assessment
+
+3. Training
+
+4. Resume Building
+
+5. Interview Preparation
+
+6. Placement
+
+Effects:
+
+- Scroll-triggered animation
+- Progress indicator
+
+==================================================
+SUCCESS STORIES
+==================================================
+
+Create a coverflow slider using Swiper.js.
+
+Each card includes:
+
+- Student image
+- Company logo
+- Salary package
+- Review
+- Star rating
+
+Effects:
+
+- Glassmorphism
+- Blur background
+- Auto slide
+
+==================================================
+PRICING
+==================================================
+
+Create three floating pricing cards.
+
+Starter
+
+₹2,999
+
+Professional
+
+₹9,999
+
+Career Elite
+
+₹19,999
+
+Features:
+
+- Monthly/yearly toggle
+- Most popular badge
+- Glow animation
+- Hover lift
+
+==================================================
+FAQ
+==================================================
+
+Create an animated accordion.
+
+Requirements:
+
+- Smooth expansion
+- Icon morphing
+- 20 FAQs
+
+==================================================
+BLOG
+==================================================
+
+Magazine-style layout.
+
+Include:
+
+- Featured article
+- Search bar
+- Categories
+- Recent posts
+- Pagination
+- Hover zoom effect
+
+==================================================
+CONTACT
+==================================================
+
+Split-screen layout.
+
+Left:
+
+- Contact details
+- Social links
+- Office location
+- Google map
+
+Right:
+
+Glassmorphism form
+
+Fields:
+
+- Name
+- Email
+- Phone
+- Course
+- Message
+
+Include:
+
+- Animated submit button
+- Success animation
+
+==================================================
+NEWSLETTER
+==================================================
+
+Create a curved CTA section.
+
+Heading:
+
+"Stay Ahead In Your Career Journey"
+
+Include:
+
+- Gradient background
+- Floating shapes
+- Email field
+- Subscribe animation
+
+==================================================
+FOOTER
+==================================================
+
+Create four columns.
+
+- Company
+- Services
+- Resources
+- Contact
+
+Include:
+
+- Animated waves
+- Social icons
+- Mini newsletter
+
+==================================================
+MICRO ANIMATIONS
+==================================================
+
+Include:
+
+- GSAP reveal animations
+- Split text effects
+- Mouse parallax
+- Floating icons
+- Magnetic buttons
+- Ripple effects
+- Hover lift
+- Progress indicator
+- Back-to-top button
+- Smooth page transitions
+- Image zoom
+- Glow cards
+
+==================================================
+SEO
+==================================================
+
+- Semantic HTML
+- Schema-ready
+- Open Graph tags
+- Twitter cards
+- Accessibility support
+- Lazy loading
+- Fast performance
+
+==================================================
+IMPORTANT
+==================================================
+
+- Do NOT use Bootstrap.
+- Write clean, modular code.
+- Comment every section.
+- Avoid inline CSS.
+- Avoid inline JavaScript.
+- Use modern CSS Grid and Flexbox.
+- Create reusable components.
+
+The final result should feel like a premium global SaaS platform, not a traditional consultancy website. The UI must be unique, futuristic, light-themed, and worthy of an Awwwards nomination.

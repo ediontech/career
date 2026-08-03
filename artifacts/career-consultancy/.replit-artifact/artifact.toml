@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Career Consultancy"
+description = "A premium, award-worthy career consulting and placement assistance website with futuristic light-themed design, GSAP animations, Three.js visuals, glassmorphism, bento grids, and full multi-page layout covering home, about, services, pricing, FAQ, blog, and contact."
+version = "1.0.0"
+id = "artifacts/career-consultancy"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22288
+
+[services.development]
+run = "pnpm --filter @workspace/career-consultancy run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/career-consultancy", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/career-consultancy/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22288"
+BASE_PATH = "/"
